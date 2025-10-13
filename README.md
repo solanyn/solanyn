@@ -1,6 +1,6 @@
 ### 👋
 
-ML/MLOps Engineer
+ML/MLOps/AI Engineer
 
 Tech I'm interested in:
 
